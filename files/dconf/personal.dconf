@@ -1,0 +1,75 @@
+# Pinned apps, app folders, which app opens on which workspace, right Super as AltGr, and push to
+# talk keys. These name apps you may not have, so this file is only loaded by: ./install.sh personal
+
+[org/gnome/shell]
+favorite-apps=['com.mitchellh.ghostty.desktop', 'com.microsoft.VSCode.desktop', 'steam.desktop', 'org.gnome.Nautilus.desktop', 'com.discordapp.Discord.desktop', 'app.zen_browser.zen.desktop', 'spotifast.desktop']
+
+[org/gnome/shell/extensions/auto-move-windows]
+application-list=['app.zen_browser.zen.desktop:1', 'dev.vencord.Vesktop.desktop:2', 'com.microsoft.VSCode.desktop:3', 'com.mitchellh.ghostty.desktop:4']
+
+[org/gnome/desktop/app-folders]
+folder-children=['System', 'Utilities', 'YaST', 'Pardus', '5c782c21-affb-4650-abcf-fb9f5e65a299', 'eb5eccc1-e5df-4fb2-bf18-38d8ef2bbade', 'e743ef6e-3f4f-4b57-a12c-8b4d6f2c4163', '13595efb-a8e5-4f3a-afd2-fa7cd97d3dd4', '27cb4ed9-7194-42ee-b5dc-45ec4a65256a', '63a125ed-8608-4005-9640-63184c110ddc']
+
+[org/gnome/settings-daemon/plugins/power]
+sleep-inactive-ac-timeout=5400
+
+[org/gnome/desktop/input-sources]
+sources=[('xkb', 'us')]
+xkb-options=['lv3:rwin_switch']
+
+[org/gnome/desktop/app-folders/folders/13595efb-a8e5-4f3a-afd2-fa7cd97d3dd4]
+apps=['org.kicad.kicad.desktop', 'org.kicad.gerbview.desktop', 'org.kicad.bitmap2component.desktop', 'org.kicad.pcbcalculator.desktop', 'org.kicad.pcbnew.desktop', 'org.kicad.eeschema.desktop']
+name='Electronics'
+
+[org/gnome/desktop/app-folders/folders/27cb4ed9-7194-42ee-b5dc-45ec4a65256a]
+apps=['com-st-microxplorer-maingui-STM32CubeMX.desktop', 'st-stm32cubeide-2.1.1.desktop']
+name='STM32'
+translate=false
+
+[org/gnome/desktop/app-folders/folders/5c782c21-affb-4650-abcf-fb9f5e65a299]
+apps=['libreoffice-calc.desktop', 'libreoffice-writer.desktop', 'libreoffice-impress.desktop']
+name='Office'
+
+[org/gnome/desktop/app-folders/folders/63a125ed-8608-4005-9640-63184c110ddc]
+apps=['wine-winecfg.desktop', 'wine-wineboot.desktop', 'wine-winefile.desktop', 'wine-winhelp.desktop', 'wine-oleview.desktop', 'wine-uninstaller.desktop', 'wine-wordpad.desktop', 'wine-winemine.desktop', 'wine-regedit.desktop']
+name='Wine'
+translate=false
+
+[org/gnome/desktop/app-folders/folders/Pardus]
+categories=['X-Pardus-Apps']
+name='X-Pardus-Apps.directory'
+translate=true
+
+[org/gnome/desktop/app-folders/folders/System]
+apps=['org.gnome.baobab.desktop', 'org.gnome.DiskUtility.desktop', 'org.gnome.Logs.desktop', 'org.freedesktop.MalcontentControl.desktop', 'org.freedesktop.GnomeAbrt.desktop', 'org.gnome.SystemMonitor.desktop']
+name='X-GNOME-Shell-System.directory'
+translate=true
+
+[org/gnome/desktop/app-folders/folders/Utilities]
+apps=['org.gnome.Decibels.desktop', 'org.gnome.Connections.desktop', 'org.gnome.Papers.desktop', 'org.gnome.font-viewer.desktop', 'org.gnome.Loupe.desktop', 'org.gnome.Showtime.desktop', 'org.gnome.Snapshot.desktop', 'org.gnome.Weather.desktop', 'org.gnome.TextEditor.desktop', 'org.gnome.Calculator.desktop']
+name='X-GNOME-Shell-Utilities.directory'
+translate=true
+
+[org/gnome/desktop/app-folders/folders/YaST]
+categories=['X-SuSE-YaST']
+name='suse-yast.directory'
+translate=true
+
+[org/gnome/desktop/app-folders/folders/e743ef6e-3f4f-4b57-a12c-8b4d6f2c4163]
+apps=['kitty.desktop', 'org.gnome.Ptyxis.desktop', 'Alacritty.desktop', 'foot.desktop', 'footclient.desktop', 'org.neovim.nvim.desktop', 'foot-server.desktop']
+name='terminal'
+translate=false
+
+[org/gnome/desktop/app-folders/folders/eb5eccc1-e5df-4fb2-bf18-38d8ef2bbade]
+apps=['org.gnome.Tour.desktop', 'org.gnome.Yelp.desktop']
+name='Documentation'
+
+# Push to talk: Alt+1 in Discord, Alt+Z in Vesktop
+[org/gnome/settings-daemon/global-shortcuts]
+applications=['com.discordapp.Discord', 'dev.vencord.Vesktop']
+
+[org/gnome/settings-daemon/global-shortcuts/com.discordapp.Discord]
+shortcuts=[('discord-push-to-talk', {'shortcuts': <['<Alt>1']>, 'description': <'Push to Talk (Normal)'>})]
+
+[org/gnome/settings-daemon/global-shortcuts/dev.vencord.Vesktop]
+shortcuts=[('pushToTalk', {'shortcuts': <['<Alt>z']>, 'description': <'Push to Talk (Normal)'>}), ('pushToTalkPriority', {'description': <'Push to Talk (Priority)'>}), ('pushToMute', {'description': <'Push to Mute'>}), ('vadPriority', {'description': <'Voice Activity Priority'>}), ('toggleMute', {'description': <'Toggle Mute'>}), ('toggleDeafen', {'description': <'Toggle Deafen'>}), ('toggleVAD', {'description': <'Toggle Push to Talk / Voice Activity'>}), ('toggleStreamerMode', {'description': <'Toggle Streamer Mode'>}), ('toggleCamera', {'description': <'Toggle Camera'>}), ('navigateBack', {'description': <'Navigate Back'>}), ('navigateForward', {'description': <'Navigate Forward'>}), ('disconnectFromVoiceChannel', {'description': <'Disconnect from Voice Channel'>})]

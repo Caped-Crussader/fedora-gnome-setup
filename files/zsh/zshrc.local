@@ -1,0 +1,5 @@
+# Personal lines, only installed by: ./install.sh personal
+if [ -f /opt/ros/jazzy/setup.zsh ]; then
+  source /opt/ros/jazzy/setup.zsh
+  [ -f ~/Code/ws_px4/install/setup.zsh ] && source ~/Code/ws_px4/install/setup.zsh
+fi

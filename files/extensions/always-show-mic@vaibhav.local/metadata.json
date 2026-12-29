@@ -1,0 +1,6 @@
+{
+  "uuid": "always-show-mic@vaibhav.local",
+  "name": "Always Show Mic Slider",
+  "description": "Keeps GNOME's built-in microphone slider visible in quick settings, even when no app is recording.",
+  "shell-version": ["51"]
+}

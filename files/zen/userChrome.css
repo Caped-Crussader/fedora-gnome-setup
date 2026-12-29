@@ -1,0 +1,46 @@
+/* Blurred tab sidebar for Zen. To undo: delete this file, blurred-tabs.jpg and
+   blurred-screen.jpg, then restart Zen. */
+:root {
+  --blurred-tabs: url("blurred-tabs.jpg") 12% center / cover no-repeat;
+}
+
+/* Maximized: a blurred copy of the whole desktop, lined up with the real wallpaper.
+   @W@x@H@ = desktop size after scaling, @PANEL@px = height of the top panel. */
+:root[sizemode="maximized"] {
+  --blurred-tabs: url("blurred-screen.jpg") 0 -@PANEL@px / @W@px @H@px no-repeat fixed;
+}
+
+/* Normal sidebar */
+:root:not([zen-compact-mode="true"]) #navigator-toolbox {
+  background: var(--blurred-tabs) !important;
+}
+
+/* Compact mode: the sidebar floats, so paint its own rounded panel instead */
+:root[zen-compact-mode="true"] #navigator-toolbox .zen-toolbar-background {
+  background: var(--blurred-tabs) !important;
+  &::before, &::after { background: none !important; }
+}
+
+/* White sidebar text and icons, also when the window is not focused */
+#navigator-toolbox {
+  --toolbox-textcolor: #fff !important;
+  --toolbox-textcolor-inactive: #fff !important;
+  --toolbar-color: #fff !important;
+  --toolbar-field-color: #fff !important;
+  --toolbarbutton-icon-fill: #fff !important;
+  --tab-text-color-selected: #fff !important;
+  --tab-selected-textcolor: #fff !important;
+  --inactive-titlebar-opacity: 1 !important;
+  color: #fff !important;
+
+  & .tab-label,
+  & .zen-current-workspace-indicator-name,
+  & .toolbarbutton-text {
+    color: #fff !important;
+    opacity: 1 !important;
+  }
+}
+#navigator-toolbox .toolbarbutton-icon {
+  color: #fff !important;
+  fill: #fff !important;
+}

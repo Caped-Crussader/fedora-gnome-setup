@@ -1,0 +1,40 @@
+# Machine-specific lines belong in ~/.zshrc.local, which is loaded at the end.
+export ZSH="$HOME/.oh-my-zsh"
+ZSH_THEME="robbyrussell"  # Starship replaces this prompt when it is installed
+plugins=(git zsh-autosuggestions zsh-syntax-highlighting zsh-autocomplete)
+
+export PATH="$HOME/.local/bin:$PATH"
+fpath=($HOME/.local/share/zsh/site-functions $fpath)
+source $ZSH/oh-my-zsh.sh
+
+if command -v starship >/dev/null 2>&1; then eval "$(starship init zsh)"; fi
+RPROMPT='%F{gray}%*%f'
+
+# Yazi shell wrapper: `y` starts yazi; q quits and cd's to yazi's dir, Q quits without cd
+function y() {
+	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
+	command yazi "$@" --cwd-file="$tmp"
+	IFS= read -r -d '' cwd < "$tmp"
+	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
+	command rm -f -- "$tmp"
+}
+
+if command -v eza >/dev/null 2>&1; then
+  alias ls='eza --icons=auto --group-directories-first'
+  alias ll='eza -lh --icons=auto --git --group-directories-first'
+  alias la='eza -lah --icons=auto --git --group-directories-first'
+  alias lt='eza --tree --level=2 --icons=auto'
+fi
+
+# Stop zsh-autocomplete's live menu from listing all ~160k dnf packages
+# (froze the shell on `sudo dnf install `). Tab completion still works.
+_dnf_guarded() {
+  if (( CURRENT > 2 )) && [[ $WIDGET == (._list_choices|.autocomplete:*) ]]; then
+    return 1
+  fi
+  _dnf5 "$@"
+}
+compdef _dnf_guarded dnf dnf5
+
+[[ -r ~/.zshrc.local ]] && source ~/.zshrc.local
+true

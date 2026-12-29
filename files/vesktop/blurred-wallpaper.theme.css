@@ -1,0 +1,30 @@
+/**
+ * @name Blurred Wallpaper
+ * @description Translucence with a pre-blurred copy of the desktop wallpaper
+ * @author local
+ * @version 1.0
+ */
+@import url("https://capnkitten.github.io/BetterDiscord/Themes/Translucence/css/source.css");
+:root {
+  --app-margin: 0px;
+  --app-radius: 12px;
+  --main-content-opacity: 0.35;
+  --sidebar-opacity: 0.45;
+  --accent-hue: 78;
+  --accent-saturation: 18%;
+  --accent-lightness: 45%;
+  --accent-text-color: #fff;
+  --app-bg: url("data:image/jpeg;base64,@IMAGE@") center / cover no-repeat;
+}
+
+/* LOW GPU: delete everything from here down to bring back the full glass effect */
+:root {
+  --app-blur: 0px;
+  --popout-blur: 0px;
+  --liquid-glass-saturation: 100%;
+  --popout-color: hsl(80, 6%, 8%, 0.94);
+  --popout-shadow: 0 4px 12px hsl(0, 0%, 0%, 0.4);
+}
+*, *::before, *::after { backdrop-filter: none !important; }
+[class^="appMount_"] * { text-shadow: none; }
+[class^="appMount_"] svg { filter: none; }

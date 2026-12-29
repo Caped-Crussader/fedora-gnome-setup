@@ -1,0 +1,56 @@
+# GNOME look and behaviour. Loaded with: dconf load / < desktop.dconf
+
+[org/gnome/desktop/interface]
+accent-color='slate'
+clock-format='24h'
+clock-show-seconds=false
+clock-show-weekday=true
+color-scheme='prefer-dark'
+document-font-name='JetBrains Mono Semi-Bold 12'
+enable-hot-corners=false
+font-antialiasing='grayscale'
+font-hinting='none'
+font-name='Adwaita Sans Semi-Bold 11 @wght=600'
+monospace-font-name='JetBrains Mono Semi-Bold 11'
+show-battery-percentage=true
+
+[org/gnome/desktop/peripherals/mouse]
+accel-profile='flat'
+speed=0.0
+
+[org/gnome/desktop/peripherals/touchpad]
+accel-profile='flat'
+two-finger-scrolling-enabled=true
+
+[org/gnome/desktop/sound]
+event-sounds=true
+theme-name='__custom'
+
+[org/gnome/desktop/wm/keybindings]
+switch-applications=['<Alt>Tab']
+switch-applications-backward=['<Shift><Alt>Tab']
+switch-to-workspace-down=@as []
+switch-to-workspace-left=['<Super>Page_Up', '<Super>KP_Prior', '<Super><Alt>Left']
+switch-to-workspace-right=['<Super>Page_Down', '<Super>KP_Next', '<Super><Alt>Right']
+switch-to-workspace-up=@as []
+switch-windows=['<Super>Tab']
+switch-windows-backward=['<Shift><Super>Tab']
+
+[org/gnome/desktop/wm/preferences]
+action-double-click-titlebar='toggle-maximize'
+auto-raise=false
+button-layout='appmenu:minimize,maximize,close'
+focus-mode='mouse'
+num-workspaces=4
+
+[org/gnome/mutter]
+attach-modal-dialogs=true
+dynamic-workspaces=false
+overlay-key='Super'
+
+[org/gnome/settings-daemon/plugins/media-keys]
+mic-mute=['<Alt>m']
+
+[org/gnome/desktop/applications/terminal]
+exec='ghostty'
+exec-arg=''

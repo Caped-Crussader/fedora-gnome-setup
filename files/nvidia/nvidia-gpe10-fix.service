@@ -1,0 +1,11 @@
+[Unit]
+Description=Turn off the false NVIDIA wake signal (gpe10) on the LOQ 15AHP9
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'echo disable > /sys/firmware/acpi/interrupts/gpe10'
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

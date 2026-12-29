@@ -1,0 +1,14 @@
+# Catppuccin Macchiato interface colors.
+# Named colors use the terminal palette, so these are exact Macchiato
+# shades while Ghostty's theme is Catppuccin Macchiato.
+set titlecolor bold,black,magenta
+set promptcolor black,blue
+set statuscolor bold,black,green
+set errorcolor bold,black,red
+set spotlightcolor black,yellow
+set selectedcolor black,cyan
+set stripecolor ,black
+set scrollercolor magenta
+set numbercolor blue
+set keycolor magenta
+set functioncolor cyan

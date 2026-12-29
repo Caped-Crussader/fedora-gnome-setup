@@ -1,0 +1,4 @@
+/* Clears Vibrancy's extra 30% tint on the VS Code file sidebar, so it matches the code area. */
+.monaco-workbench.monaco-workbench.monaco-workbench .part.sidebar {
+  background-color: transparent !important;
+}

@@ -1,0 +1,4 @@
+catppuccin.catppuccin-vsc
+cweijan.vscode-office
+elanandkumar.el-vsc-product-icon-theme
+illixion.vscode-vibrancy-continued

@@ -1,0 +1,31 @@
+--- a/sensors.js	2026-12-28 18:23:45.874454012 +0530
++++ b/sensors.js	2026-12-28 18:23:45.883756461 +0530
+@@ -800,7 +800,7 @@
+                 new FileModule.File(cardBase + 'gpu_busy_percent').read().then(value => {
+                     let usage = parseInt(value) * 0.01;
+                     this._returnGpuGroupHeader(callback, typeName, usage);
+-                    this._returnGpuValue(callback, 'Usage', usage, typeName, 'percent');
++                    this._returnGpuValue(callback, 'Utilization', usage, typeName, 'percent');
+                 }).catch(err => {
+                     this._returnGpuGroupHeader(callback, typeName, null);
+                 });
+@@ -1001,6 +1001,8 @@
+             // try to discover up to 10 cards starting from index 0
+             for(let i = 0; i < 10 ; i++){
+                 new FileModule.File('/sys/class/drm/card'+i+'/device/vendor').read().then(value => {
++                    // LOCAL PATCH: AMD only, so the AMD GPU is always gpu#1
++                    if (value.trim().toLowerCase() !== '0x1002') return;
+                     this._gpu_drm_indices.push(i);
+                     this._gpu_drm_vendors.push(value);
+                 }).catch(err => { });
+@@ -1031,7 +1033,9 @@
+     // wait up to `update_time` seconds before getting any results and reporting them through the
+     // callback.
+     _reconfigureNvidiaSmiProcess() {
+-        if (this._settings.get_boolean('show-gpu')) {
++        // LOCAL PATCH: never run nvidia-smi, it wakes the NVIDIA GPU and drains the battery
++        const useNvidiaSmi = false;
++        if (useNvidiaSmi && this._settings.get_boolean('show-gpu')) {
+             this._terminateNvidiaSmiProcess();
+ 
+             try {
