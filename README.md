@@ -1,3 +1,5 @@
+NOTE: Made as a personal backup.
+
 # Fedora GNOME setup
 
 A dark, blurred, macOS-like GNOME desktop for Fedora, and the scripts to rebuild it after a fresh
