@@ -32,7 +32,7 @@ The screenshots use the purple accent. The scripts set a dark olive one, which y
 ## Install
 
 ```bash
-git clone <this repo's URL> fedora-gnome-setup
+git clone https://github.com/Caped-Crussader/fedora-gnome-setup.git
 cd fedora-gnome-setup
 ./install.sh --list      # see what each module does
 ./install.sh all         # everything except the optional modules
@@ -52,54 +52,54 @@ Files it replaces, and a dump of all your GNOME settings, are saved first in
 
 ## What you get
 
-| Module | What it does |
-|---|---|
-| `packages` | Ghostty, VS Code, zsh, eza, bat, fzf, zoxide, btop, fastfetch, yazi, theme build tools. Adds the Ghostty and yazi COPRs, the VS Code repo and Flathub |
-| `fonts` | JetBrains Mono, and its Nerd Font version |
-| `wallpaper` | Foggy forest, for the desktop and lock screen |
-| `cursor` | Bibata Modern Ice |
-| `icons` | MacTahoe icons with the folders recoloured olive |
-| `theme` | MacTahoe Dark for GTK, libadwaita and the shell, with two fixes ([below](#the-theme-fixes)) |
+| Module         | What it does                                                                                                                                                                                                                                                                     |
+| -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `packages`   | Ghostty, VS Code, zsh, eza, bat, fzf, zoxide, btop, fastfetch, yazi, theme build tools. Adds the Ghostty and yazi COPRs, the VS Code repo and Flathub                                                                                                                            |
+| `fonts`      | JetBrains Mono, and its Nerd Font version                                                                                                                                                                                                                                        |
+| `wallpaper`  | Foggy forest, for the desktop and lock screen                                                                                                                                                                                                                                    |
+| `cursor`     | Bibata Modern Ice                                                                                                                                                                                                                                                                |
+| `icons`      | MacTahoe icons with the folders recoloured olive                                                                                                                                                                                                                                 |
+| `theme`      | MacTahoe Dark for GTK, libadwaita and the shell, with two fixes ([below](#the-theme-fixes))                                                                                                                                                                                       |
 | `extensions` | Blur my Shell, Dash to Panel, Tiling Shell, Vitals, Just Perfection, Media Controls, Clipboard Indicator, Auto Move Windows, User Themes and Background Logo, with their settings. Also a small extension that keeps the microphone slider and its device menu in quick settings |
-| `desktop` | Fonts, 24-hour clock, 4 fixed workspaces, focus follows mouse, flat mouse acceleration, shortcuts (Alt+M mutes the mic), a quieter alert sound |
-| `terminal` | Ghostty in Catppuccin Macchiato, see-through, as the default terminal |
-| `shell` | zsh, Oh My Zsh with autosuggestions, highlighting and autocomplete, the Starship prompt, btop and nano colours |
-| `nvim` | LazyVim with see-through Catppuccin colours that match VS Code |
-| `vscode` | Catppuccin Macchiato, icons, and a see-through window through Vibrancy Continued |
-| `zen` | Zen Browser with the blurred wallpaper behind the tab sidebar, and its shortcuts |
-| `vesktop` | Vesktop (Discord) with the [Translucence](https://github.com/CapnKitten/BetterDiscord) theme over the blurred wallpaper |
-| `spotifast` | [Spotifast](https://spotifast.rocks), a native Spotify client, with Catppuccin and Spotify's icon |
-| `grub` | The Sekiro boot menu theme. Asks before touching GRUB |
+| `desktop`    | Fonts, 24-hour clock, 4 fixed workspaces, focus follows mouse, flat mouse acceleration, shortcuts (Alt+M mutes the mic), a quieter alert sound                                                                                                                                   |
+| `terminal`   | Ghostty in Catppuccin Macchiato, see-through, as the default terminal                                                                                                                                                                                                            |
+| `shell`      | zsh, Oh My Zsh with autosuggestions, highlighting and autocomplete, the Starship prompt, btop and nano colours                                                                                                                                                                   |
+| `nvim`       | LazyVim with see-through Catppuccin colours that match VS Code                                                                                                                                                                                                                   |
+| `vscode`     | Catppuccin Macchiato, icons, and a see-through window through Vibrancy Continued                                                                                                                                                                                                 |
+| `zen`        | Zen Browser with the blurred wallpaper behind the tab sidebar, and its shortcuts                                                                                                                                                                                                 |
+| `vesktop`    | Vesktop (Discord) with the [Translucence](https://github.com/CapnKitten/BetterDiscord) theme over the blurred wallpaper                                                                                                                                                           |
+| `spotifast`  | [Spotifast](https://spotifast.rocks), a native Spotify client, with Catppuccin and Spotify's icon                                                                                                                                                                                 |
+| `grub`       | The Sekiro boot menu theme. Asks before touching GRUB                                                                                                                                                                                                                            |
 
 These only run when you name them:
 
-| Module | What it does |
-|---|---|
-| `nvidia-gpe10` | Lets the NVIDIA GPU sleep on the **Lenovo LOQ 15AHP9 (83DX)**. Refuses to run on other models ([below](#nvidia-battery-drain)) |
-| `mic-denoise` | Removes background noise from the mic for every app, with Easy Effects |
-| `kicad` | Starts KiCad with the adw-gtk3 dark theme |
-| `personal` | My pinned apps, app folders, workspace rules, push-to-talk keys, ROS shell lines and full VS Code extension list. Probably not what you want |
+| Module           | What it does                                                                                                                                 |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `nvidia-gpe10` | Lets the NVIDIA GPU sleep on the **Lenovo LOQ 15AHP9 (83DX)**. Refuses to run on other models ([below](#nvidia-battery-drain))          |
+| `mic-denoise`  | Removes background noise from the mic for every app, with Easy Effects                                                                       |
+| `kicad`        | Starts KiCad with the adw-gtk3 dark theme                                                                                                    |
+| `personal`     | My pinned apps, app folders, workspace rules, push-to-talk keys, ROS shell lines and full VS Code extension list. Probably not what you want |
 
 ## Shortcuts
 
 Changed from GNOME's defaults by the `desktop` module:
 
-| Keys | Action |
-|---|---|
-| Alt+M | Mute or unmute the microphone |
-| Super+Tab, Shift+Super+Tab | Switch windows |
-| Alt+Tab, Shift+Alt+Tab | Switch apps (Super+Tab no longer does this) |
-| Super+Page Up / Page Down, or Super+Alt+Left / Right | Previous or next workspace |
-| Ctrl+Alt+arrows | No longer switch workspaces |
+| Keys                                                 | Action                                      |
+| ---------------------------------------------------- | ------------------------------------------- |
+| Alt+M                                                | Mute or unmute the microphone               |
+| Super+Tab, Shift+Super+Tab                           | Switch windows                              |
+| Alt+Tab, Shift+Alt+Tab                               | Switch apps (Super+Tab no longer does this) |
+| Super+Page Up / Page Down, or Super+Alt+Left / Right | Previous or next workspace                  |
+| Ctrl+Alt+arrows                                      | No longer switch workspaces                 |
 
 Added by the extensions, at their default keys:
 
-| Keys | Action |
-|---|---|
-| Super+arrows | Move the window between tiles (Tiling Shell) |
-| Ctrl+F9 | Open the clipboard history |
-| Ctrl+F11, Ctrl+F12 | Previous or next clipboard entry |
-| Ctrl+F10, Ctrl+F8 | Clear the clipboard history, private mode |
+| Keys               | Action                                       |
+| ------------------ | -------------------------------------------- |
+| Super+arrows       | Move the window between tiles (Tiling Shell) |
+| Ctrl+F9            | Open the clipboard history                   |
+| Ctrl+F11, Ctrl+F12 | Previous or next clipboard entry             |
+| Ctrl+F10, Ctrl+F8  | Clear the clipboard history, private mode    |
 
 In Zen, Alt+click opens a link in Glance, Ctrl+Shift+A opens add-ons, and the number keys that switch
 workspaces are off. In the shell, `y` opens yazi and leaves you in the folder you quit from.
@@ -123,13 +123,13 @@ VS Code, Neovim, Ghostty and nano use their default keys.
 
 ## When something changes
 
-| After you... | Run |
-|---|---|
-| change the wallpaper | `zen-blur` and `vesktop-blur`, then restart Zen |
-| change the screen or scaling | `zen-blur`, then restart Zen |
-| update or reinstall MacTahoe | `./install.sh theme` |
-| get a Vitals update and have an AMD + NVIDIA laptop | `./install.sh extensions` |
-| upgrade GNOME | `./install.sh extensions` |
+| After you...                                        | Run                                                 |
+| --------------------------------------------------- | --------------------------------------------------- |
+| change the wallpaper                                | `zen-blur` and `vesktop-blur`, then restart Zen |
+| change the screen or scaling                        | `zen-blur`, then restart Zen                      |
+| update or reinstall MacTahoe                        | `./install.sh theme`                              |
+| get a Vitals update and have an AMD + NVIDIA laptop | `./install.sh extensions`                         |
+| upgrade GNOME                                       | `./install.sh extensions`                         |
 
 `./install.sh extensions` and `desktop` also put those settings back to the ones in this repo.
 
