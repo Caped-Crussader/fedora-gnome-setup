@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# zsh with Oh My Zsh, plugins and the Starship prompt; btop and nano colours
+# zsh with Oh My Zsh, plugins and the Starship prompt; btop, yazi, fastfetch and nano colours
 source "$(dirname "$0")/../lib/common.sh"
 
 omz="$HOME/.oh-my-zsh"
@@ -18,6 +18,11 @@ fi
 put "$FILES/zsh/zshrc" "$HOME/.zshrc"
 put "$FILES/zsh/starship.toml" "$HOME/.config/starship.toml"
 put "$FILES/btop/btop.conf" "$HOME/.config/btop/btop.conf"
+put "$FILES/fastfetch/config.jsonc" "$HOME/.config/fastfetch/config.jsonc"
+put "$FILES/yazi/theme.toml" "$HOME/.config/yazi/theme.toml"
+for f in "$FILES"/yazi/everforest-olive.yazi/*; do
+    put "$f" "$HOME/.config/yazi/flavors/everforest-olive.yazi/${f##*/}"
+done
 put "$FILES/nano/nanorc" "$HOME/.config/nano/nanorc"
 
 if [[ $(getent passwd "$USER" | cut -d: -f7) != */zsh ]]; then

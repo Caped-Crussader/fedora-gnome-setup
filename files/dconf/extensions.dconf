@@ -26,14 +26,14 @@ corner-radius=25
 corner-when-maximized=false
 dynamic-opacity=false
 enable-all=false
-opacity=255
+opacity=254
 pipeline='pipeline_default'
 pipeline-auto-mode=false
 pipeline-dark='pipeline_default'
 pipeline-light='pipeline_default'
 rounded-corners=0
 static-blur=true
-whitelist=['org.gnome.Nautilus', 'com.discordapp.Discord', 'org.gnome.Settings', 'org.gnome.*', 'com.mattjakeman.ExtensionManager', 'io.github.seadve.Kooha', 'com.microsoft.VSCode']
+whitelist=['org.gnome.Nautilus', 'com.discordapp.Discord', 'org.gnome.Settings', 'org.gnome.*', 'com.mattjakeman.ExtensionManager', 'io.github.seadve.Kooha', 'com.microsoft.VSCode', 'spotifast']
 
 [org/gnome/shell/extensions/blur-my-shell/coverflow-alt-tab]
 blur=true

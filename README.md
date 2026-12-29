@@ -26,6 +26,12 @@ Made on Fedora 45 with GNOME 51.
     <td align="center">Zen Browser and clipboard history</td>
     <td align="center">Vesktop, notifications and calendar</td>
   </tr>
+  <tr>
+    <td colspan="2"><a href="screenshots/spotifast-yazi.webp"><img src="screenshots/spotifast-yazi.webp" alt="Spotifast with a see-through olive theme, next to yazi in a see-through terminal"></a></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">Spotifast and yazi</td>
+  </tr>
 </table>
 
 The screenshots use the purple accent. The scripts set a dark olive one, which you can
@@ -65,12 +71,12 @@ Files it replaces, and a dump of all your GNOME settings, are saved first in
 | `extensions` | Blur my Shell, Dash to Panel, Tiling Shell, Vitals, Just Perfection, Media Controls, Clipboard Indicator, Auto Move Windows, User Themes and Background Logo, with their settings. Also a small extension that keeps the microphone slider and its device menu in quick settings |
 | `desktop`    | Fonts, 24-hour clock, 4 fixed workspaces, focus follows mouse, flat mouse acceleration, shortcuts (Alt+M mutes the mic), a quieter alert sound                                                                                                                                   |
 | `terminal`   | Ghostty in Catppuccin Macchiato, see-through, as the default terminal                                                                                                                                                                                                            |
-| `shell`      | zsh, Oh My Zsh with autosuggestions, highlighting and autocomplete, the Starship prompt, btop and nano colours                                                                                                                                                                   |
+| `shell`      | zsh, Oh My Zsh with autosuggestions, highlighting and autocomplete, the Starship prompt, btop, yazi, fastfetch and nano colours                                                                                                                                                  |
 | `nvim`       | LazyVim with see-through Catppuccin colours that match VS Code                                                                                                                                                                                                                   |
 | `vscode`     | Catppuccin Macchiato, icons, and a see-through window through Vibrancy Continued                                                                                                                                                                                                 |
 | `zen`        | Zen Browser with the blurred wallpaper behind the tab sidebar, and its shortcuts                                                                                                                                                                                                 |
 | `vesktop`    | Vesktop (Discord) with the [Translucence](https://github.com/CapnKitten/BetterDiscord) theme over the blurred wallpaper                                                                                                                                                           |
-| `spotifast`  | [Spotifast](https://spotifast.rocks), a native Spotify client, with Catppuccin and Spotify's icon                                                                                                                                                                                 |
+| `spotifast`  | [Spotifast](https://spotifast.rocks), a native Spotify client, with a see-through olive theme and Spotify's icon                                                                                                                                                                  |
 | `grub`       | The Sekiro boot menu theme. Asks before touching GRUB                                                                                                                                                                                                                            |
 
 These only run when you name them:

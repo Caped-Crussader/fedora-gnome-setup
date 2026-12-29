@@ -8,6 +8,7 @@
 | `files/patches/vitals-amd-gpu.patch` | A change to [Vitals](https://github.com/corecoding/Vitals) | GPL-2.0, like Vitals |
 | `files/zsh/starship.toml` | Based on Starship's [Catppuccin Powerline preset](https://starship.rs/presets/catppuccin-powerline) | ISC |
 | `files/btop/btop.conf` | [btop](https://github.com/aristocratos/btop)'s generated config | Apache-2.0 |
+| `files/yazi/everforest-olive.yazi/` | Yazi's [Catppuccin Macchiato flavor](https://github.com/yazi-rs/flavors), recoloured with [Everforest](https://github.com/sainnhe/everforest) colours; code previews use [Catppuccin's theme](https://github.com/catppuccin/bat) unchanged | MIT, see the licence files in the folder |
 | `files/fedora-black.png` | The Fedora logo, a trademark of Red Hat, Inc. | [Fedora trademark guidelines](https://fedoraproject.org/wiki/Legal:Trademark_guidelines) |
 
 This project is not affiliated with or endorsed by the Fedora Project or Red Hat.
