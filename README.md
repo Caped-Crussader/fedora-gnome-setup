@@ -34,9 +34,6 @@ Made on Fedora 45 with GNOME 51.
   </tr>
 </table>
 
-The screenshots use the purple accent. The scripts set a dark olive one, which you can
-[change in Settings](#steps-you-do-by-hand).
-
 ## Install
 
 ```bash
